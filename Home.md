@@ -1,0 +1,3 @@
+Welcome to the WebMind wiki!
+
+As the modpack is still in alpha, this page will not be updated for some time. Once the story and structure are more fleshed-out, then the wiki will start to get pages added to it. We plan to provide some simple guides for major mods in the modpack (for those who have never used them before), as well as some of our more obscure changes. If you have a wiki page you would like to suggest, please submit a suggestion in the Issues tab!
